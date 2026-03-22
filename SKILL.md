@@ -1,9 +1,10 @@
 ---
 name: lovecoach
 description: >
-  Deep AI dating coach with psychology. Attachment style analysis, flirting strategy,
-  shit test detection, conflict resolution, date planning. Decode crush messages,
-  generate attractive replies. 恋爱教练 约会策略 聊天技巧 追女生 挽回 废物测试
+  恋爱教练 约会策略 追人技巧 挽回分手 废物测试。Love coach, dating strategy, relationship advice.
+  Attachment style analysis, flirting, conflict resolution, date planning.
+  聊天技巧 搭讪开场 暧昧升温 表白时机 冷战处理 依恋分析。
+  crush decode reply love dating relationship coach 恋爱 追女生 追男生
 metadata:
   openclaw:
     emoji: "🔥"
