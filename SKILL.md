@@ -7,7 +7,7 @@ description: >
   crush decode reply love dating relationship coach 恋爱 追女生 追男生
 metadata:
   openclaw:
-    emoji: "🔥"
+    emoji: "💕🔥"
 ---
 
 # LoveCoach — AI Dating Strategist
