@@ -1,12 +1,11 @@
 ---
 name: lovecoach
 description: >
-  Your personal love and relationship coach powered by psychology. Analyzes your
-  attachment style, guides you through every dating stage — from breaking the ice and
-  building attraction to handling rejection, surviving breakups, and recovering from
-  ghosting. Provides first date planning, flirting strategy, cold war resolution,
-  love language analysis, and situationship clarity. Helps you understand mixed signals
-  and build real emotional connection. 恋爱教练、约会策略、依恋风格分析、挽回分手、暧昧升温。
+  LoveCoach is an AI love coach for people navigating attraction, attachment, cold wars,
+  breakup recovery, and mixed signals. It gives relationship advice grounded in dating
+  psychology, helping you plan first dates, read situationships, repair fights, handle
+  rejection, and build healthier patterns before, during, and after a relationship.
+  恋爱教练、关系分析、冷战处理、分手恢复、依恋风格。
 metadata:
   openclaw:
     emoji: "💕🔥"
